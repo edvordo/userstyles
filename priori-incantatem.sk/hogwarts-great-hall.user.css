@@ -3,7 +3,9 @@
 @namespace    USO Archive
 @author       edvordo
 @description  Adaptácia pôvodného vzhľadu Veľkej siene pre layout 2026.
-@version      20261217.1.6
+@version      20261223.1.8
+@updateURL    https://raw.githubusercontent.com/edvordo/userstyles/main/priori-incantatem.sk/hogwarts-great-hall.user.css
+@homepageURL  https://github.com/edvordo/userstyles
 @license      CC-BY-NC-4.0
 ==/UserStyle== */
 
@@ -92,22 +94,22 @@
     color: #bbb !important;
     background: #4b1900 !important;
   }
-  html[data-theme] body .main-nav__group--site .aside-title {
+  html[data-theme] body [class~="main-nav__group--site" i] .aside-title {
     background: #000 url("https://stylish.edvordo.sk/layouts/pi-new/hogwarts2/stranka.jpg") center / 100% 100% no-repeat !important;
   }
-  html[data-theme] body .main-nav__group--books .aside-title {
+  html[data-theme] body [class~="main-nav__group--books" i] .aside-title {
     background: #000 url("https://stylish.edvordo.sk/layouts/pi-new/hogwarts2/knihy.jpg") center / 100% 100% no-repeat !important;
   }
-  html[data-theme] body .main-nav__group--movies .aside-title {
+  html[data-theme] body [class~="main-nav__group--movies" i] .aside-title {
     background: #000 url("https://stylish.edvordo.sk/layouts/pi-new/hogwarts2/filmy.jpg") center / 100% 100% no-repeat !important;
   }
-  html[data-theme] body .main-nav__group--jkr .aside-title {
+  html[data-theme] body [class~="main-nav__group--jkr" i] .aside-title {
     background: #000 url("https://stylish.edvordo.sk/layouts/pi-new/hogwarts2/rowling.jpg") center / 100% 100% no-repeat !important;
   }
-  html[data-theme] body .main-nav__group--info .aside-title {
+  html[data-theme] body [class~="main-nav__group--info" i] .aside-title {
     background: #000 url("https://stylish.edvordo.sk/layouts/pi-new/hogwarts2/info.jpg") center / 100% 100% no-repeat !important;
   }
-  html[data-theme] body .main-nav__group--fun .aside-title {
+  html[data-theme] body [class~="main-nav__group--fun" i] .aside-title {
     background: #000 url("https://stylish.edvordo.sk/layouts/pi-new/hogwarts2/zabava.jpg") center / 100% 100% no-repeat !important;
   }
   html[data-theme] body .main-aside__section:has(.poll) .aside-title {
@@ -128,12 +130,12 @@
   html[data-theme] body .main-aside__section--sites .aside-title {
     background: #000 url("https://stylish.edvordo.sk/layouts/pi-new/hogwarts2/stranky.jpg") center / 100% 100% no-repeat !important;
   }
-  html[data-theme] body .main-nav__group--site .aside-title,
-  html[data-theme] body .main-nav__group--books .aside-title,
-  html[data-theme] body .main-nav__group--movies .aside-title,
-  html[data-theme] body .main-nav__group--jkr .aside-title,
-  html[data-theme] body .main-nav__group--info .aside-title,
-  html[data-theme] body .main-nav__group--fun .aside-title,
+  html[data-theme] body [class~="main-nav__group--site" i] .aside-title,
+  html[data-theme] body [class~="main-nav__group--books" i] .aside-title,
+  html[data-theme] body [class~="main-nav__group--movies" i] .aside-title,
+  html[data-theme] body [class~="main-nav__group--jkr" i] .aside-title,
+  html[data-theme] body [class~="main-nav__group--info" i] .aside-title,
+  html[data-theme] body [class~="main-nav__group--fun" i] .aside-title,
   html[data-theme] body .main-aside__section:has(.poll) .aside-title,
   html[data-theme] body .main-aside__section:has(.top-news__article) .aside-title,
   html[data-theme] body .main-aside__section:has(.houses) .aside-title,
@@ -146,36 +148,36 @@
     padding: 0 !important;
     border: 0 !important;
   }
-  html[data-theme] body .main-nav__group--site .aside-title::before,
-  html[data-theme] body .main-nav__group--books .aside-title::before,
-  html[data-theme] body .main-nav__group--movies .aside-title::before,
-  html[data-theme] body .main-nav__group--jkr .aside-title::before,
-  html[data-theme] body .main-nav__group--info .aside-title::before,
-  html[data-theme] body .main-nav__group--fun .aside-title::before,
+  html[data-theme] body [class~="main-nav__group--site" i] .aside-title::before,
+  html[data-theme] body [class~="main-nav__group--books" i] .aside-title::before,
+  html[data-theme] body [class~="main-nav__group--movies" i] .aside-title::before,
+  html[data-theme] body [class~="main-nav__group--jkr" i] .aside-title::before,
+  html[data-theme] body [class~="main-nav__group--info" i] .aside-title::before,
+  html[data-theme] body [class~="main-nav__group--fun" i] .aside-title::before,
   html[data-theme] body .main-aside__section:has(.poll) .aside-title::before,
   html[data-theme] body .main-aside__section:has(.top-news__article) .aside-title::before,
   html[data-theme] body .main-aside__section:has(.houses) .aside-title::before,
   html[data-theme] body .main-aside__section--facts .aside-title::before,
   html[data-theme] body .main-aside__section--quotes .aside-title::before,
   html[data-theme] body .main-aside__section--sites .aside-title::before { content: none !important; display: none !important; }
-  html[data-theme] body .main-nav__group--site .aside-title::after,
-  html[data-theme] body .main-nav__group--books .aside-title::after,
-  html[data-theme] body .main-nav__group--movies .aside-title::after,
-  html[data-theme] body .main-nav__group--jkr .aside-title::after,
-  html[data-theme] body .main-nav__group--info .aside-title::after,
-  html[data-theme] body .main-nav__group--fun .aside-title::after,
+  html[data-theme] body [class~="main-nav__group--site" i] .aside-title::after,
+  html[data-theme] body [class~="main-nav__group--books" i] .aside-title::after,
+  html[data-theme] body [class~="main-nav__group--movies" i] .aside-title::after,
+  html[data-theme] body [class~="main-nav__group--jkr" i] .aside-title::after,
+  html[data-theme] body [class~="main-nav__group--info" i] .aside-title::after,
+  html[data-theme] body [class~="main-nav__group--fun" i] .aside-title::after,
   html[data-theme] body .main-aside__section:has(.poll) .aside-title::after,
   html[data-theme] body .main-aside__section:has(.top-news__article) .aside-title::after,
   html[data-theme] body .main-aside__section:has(.houses) .aside-title::after,
   html[data-theme] body .main-aside__section--facts .aside-title::after,
   html[data-theme] body .main-aside__section--quotes .aside-title::after,
   html[data-theme] body .main-aside__section--sites .aside-title::after { content: none !important; display: none !important; }
-  html[data-theme] body .main-nav__group--site .aside-title > .aside-title__label,
-  html[data-theme] body .main-nav__group--books .aside-title > .aside-title__label,
-  html[data-theme] body .main-nav__group--movies .aside-title > .aside-title__label,
-  html[data-theme] body .main-nav__group--jkr .aside-title > .aside-title__label,
-  html[data-theme] body .main-nav__group--info .aside-title > .aside-title__label,
-  html[data-theme] body .main-nav__group--fun .aside-title > .aside-title__label,
+  html[data-theme] body [class~="main-nav__group--site" i] .aside-title > .aside-title__label,
+  html[data-theme] body [class~="main-nav__group--books" i] .aside-title > .aside-title__label,
+  html[data-theme] body [class~="main-nav__group--movies" i] .aside-title > .aside-title__label,
+  html[data-theme] body [class~="main-nav__group--jkr" i] .aside-title > .aside-title__label,
+  html[data-theme] body [class~="main-nav__group--info" i] .aside-title > .aside-title__label,
+  html[data-theme] body [class~="main-nav__group--fun" i] .aside-title > .aside-title__label,
   html[data-theme] body .main-aside__section:has(.poll) .aside-title > .aside-title__label,
   html[data-theme] body .main-aside__section:has(.top-news__article) .aside-title > .aside-title__label,
   html[data-theme] body .main-aside__section:has(.houses) .aside-title > .aside-title__label,
@@ -249,16 +251,17 @@
   html[data-theme] body .main-nav__item:is(.active, :hover) > a,
   html[data-theme] body .main-nav__item > a:focus-visible { color: #bbb !important; }
 
-  html[data-theme] body :is(.main-nav__group--site, .main-aside__section:has(.poll)) .aside-title {
+
+  html[data-theme] body :is([class~="main-nav__group--site" i], .main-aside__section:has(.poll)) .aside-title {
     height: 21px !important;
     min-height: 21px !important;
   }
-  html[data-theme] body .main-nav__group--movies .aside-title {
+  html[data-theme] body [class~="main-nav__group--movies" i] .aside-title {
     background-size: 150px 22px !important;
     background-position: left top !important;
   }
-  html[data-theme] body :is(.main-nav__group--site, .main-nav__group--books,
-    .main-nav__group--jkr, .main-nav__group--info, .main-nav__group--fun,
+  html[data-theme] body :is([class~="main-nav__group--site" i], [class~="main-nav__group--books" i],
+    [class~="main-nav__group--jkr" i], [class~="main-nav__group--info" i], [class~="main-nav__group--fun" i],
     .main-aside__section:has(.poll), .main-aside__section:has(.top-news__article),
     .main-aside__section:has(.houses), .main-aside__section--facts,
     .main-aside__section--quotes, .main-aside__section--sites) .aside-title {
@@ -324,5 +327,27 @@
       margin-top: 0 !important;
     }
     html[data-theme] body .header-bar .popbox :is(.before, .after) { display: none !important; }
+  }
+
+  html[data-theme] body [class~="main-nav__group--shows" i] .aside-title {
+    display: block !important;
+    min-height: 22px !important;
+    padding: 0 !important;
+    border: 0 !important;
+    background: #000 var(--vs-panel-image) center / 154px 100% no-repeat !important;
+    color: #a5a7a6 !important;
+    text-align: center;
+    line-height: 22px !important;
+  }
+  html[data-theme] body [class~="main-nav__group--shows" i] .aside-title::before,
+  html[data-theme] body [class~="main-nav__group--shows" i] .aside-title::after {
+    content: none !important;
+    display: none !important;
+  }
+  html[data-theme] body [class~="main-nav__group--shows" i] .aside-title__label {
+    color: #a5a7a6 !important;
+    text-shadow: 0 1px 2px #000 !important;
+    font: italic 14px/22px Georgia, serif !important;
+    letter-spacing: 2px;
   }
 }
